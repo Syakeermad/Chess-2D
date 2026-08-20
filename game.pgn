@@ -1,0 +1,12 @@
+[Event "Python Chess"]
+[Site "Local"]
+[Date "2026.08.18"]
+[Round "1"]
+[White "Alice"]
+[Black "Bob"]
+[Result "1-0"]
+[GameMode "player"]
+[Difficulty "MEDIUM"]
+[TimeControl "10 MIN"]
+
+1. e2e4 e7e5 2. g1f3 b8c6 1-0
